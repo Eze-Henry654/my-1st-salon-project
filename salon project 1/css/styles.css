@@ -1,0 +1,184 @@
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* ====== GENERAL ====== */
+body {
+    color: #fff;
+    background-color: #111;
+    line-height: 1.6;
+}
+
+h1,
+h2 {
+    color: #f5c542;
+    /* gold accent */
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ====== NAVBAR ====== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+nav h1 {
+    font-size: 1.5em;
+    color: #f5c542;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f5c542;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+    background: url('barber-bg.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-text h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f5c542;
+    color: #000;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #e0b134;
+}
+
+/* ====== SERVICES ====== */
+#services ul {
+    list-style: none;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+#services ul li {
+    margin: 10px 0;
+    border-bottom: 1px solid #333;
+    padding: 8px;
+}
+
+/* ====== GALLERY ====== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* ====== CONTACT ====== */
+#contact p {
+    text-align: center;
+    margin: 8px 0;
+}
+
+#contact .btn {
+    display: block;
+    width: fit-content;
+    margin: 15px auto;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    color: #aaa;
+    font-size: 0.9em;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-text h2 {
+        font-size: 1.8em;
+    }
+}
